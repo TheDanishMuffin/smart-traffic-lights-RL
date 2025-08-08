@@ -3,7 +3,7 @@
 ![Python](https://img.shields.io/badge/python-3.11-blue.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-A simulation environment built with SUMO and Python to train a reinforcement learning agent that optimizes traffic light timing to reduce vehicle wait times and CO2 emissions. This project uses a Proximal Policy Optimization (PPO) model from the `stable-baselines3` library.
+A simulation environment built with SUMO and Python to train a reinforcement learning agent that optimizes traffic light timing to reduce vehicle wait times and CO2 emissions. This project, completed in Nov 2024, uses a Proximal Policy Optimization (PPO) model from the `stable-baselines3` library.
 
 ## Key Features
 * **Custom SUMO Environment**: A custom `gymnasium`-compatible environment was developed to interface directly with the running SUMO traffic simulation.
@@ -18,7 +18,7 @@ A simulation environment built with SUMO and Python to train a reinforcement lea
 * **Core Language**: Python 3.11
 
 ## Research Paper
-Please visit the [paper on Medium](https://medium.com/@dinesh.babu1408/smart-traffic-lights-with-reinforcement-learning-996d034451ec) to see data and results of the experiment
+Please visit the [paper on Medium](https://medium.com/@dinesh.babu1408/smart-traffic-lights-with-reinforcement-learning-996d034451ec) to see data and results of the experiment.
 
 ## Setup and Installation
 
